@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "977938104982",
+    "project_id": "chidu-67c82",
+    "storage_bucket": "chidu-67c82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977938104982:android:15ed656e5778e5d51f38b7",
+        "android_client_info": {
+          "package_name": "com.example.chidu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZNirrLclI7JhWmEK_uZnN5i69zS6vF7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
